@@ -1,0 +1,17 @@
+# Gradle
+.gradle/
+build/
+build_output.txt
+
+# Kotlin JS
+kotlin-js-store/
+node_modules/
+
+# IDE
+.idea/
+*.iml
+local.properties
+
+# OS
+.DS_Store
+Thumbs.db
